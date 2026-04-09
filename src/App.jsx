@@ -1,4 +1,4 @@
-import './App.css'
+import { Link } from "react-router";
 
 const App = () => {
   return (
@@ -8,7 +8,7 @@ const App = () => {
       <nav>
         <ul>
           <li>
-            <a href="profile">Profile page</a>
+            <Link to="profile">Profile page</Link>
           </li>
         </ul>
       </nav>
@@ -16,4 +16,5 @@ const App = () => {
   );
 };
 
-export default App
+export default App;
+
