@@ -2,6 +2,8 @@ import { useParams } from "react-router";
 import DefaultProfile from "./DefaultProfile";
 import Spinach from "./Spinach";
 import Popeye from "./Popeye";
+import Coffee from "./Coffee";
+import Doughnuts from "./Doughnuts";
 
 const Profile = () => {
   const { name } = useParams();
@@ -16,6 +18,10 @@ const Profile = () => {
         <Popeye />
       ) : name === "spinach" ? (
         <Spinach />
+      ) : name === "doughnuts" ? (
+        <Doughnuts />
+      ) : name === "coffee" ? (
+        <Coffee />
       ) : (
         <DefaultProfile />
       )}
